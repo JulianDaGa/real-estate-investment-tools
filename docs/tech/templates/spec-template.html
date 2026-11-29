@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Specification – {{FEATURE_NAME}}</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 960px; margin: auto; padding: 1rem; color: #222; }
+    h1 { border-bottom: 2px solid #2e7d32; } h2 { color: #2e7d32; }
+    table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #ccc; padding: .4rem; text-align: left; vertical-align: top; }
+    .id { font-family: monospace; font-weight: bold; } .deprecated { text-decoration: line-through; color: #999; }
+    pre { background: #f5f5f5; padding: .5rem; }
+  </style>
+</head>
+<body>
+  <h1>Specification – {{FEATURE_NAME}}</h1>
+  <table>
+    <tr><th>Function code</th><td class="id">{{FUNCTION}}</td></tr>
+    <tr><th>Requirement</th><td><a href="../requirements/{{feature}}.html">requirements/{{feature}}.html</a></td></tr>
+    <tr><th>Status</th><td>Draft | Validated</td></tr>
+    <tr><th>Last update</th><td>{{YYYY-MM-DD}} – {{TRIGRAM}}-{{NNN}}</td></tr>
+  </table>
+
+  <h2>1. Functional overview</h2>
+  <p>{{How the feature works, user flow, screens.}}</p>
+
+  <h2>2. Rules</h2>
+  <table>
+    <tr><th>Code</th><th>Rule</th><th>Requirement</th><th>Status</th><th>Since</th></tr>
+    <tr>
+      <td class="id">RG-{{FUNCTION}}-001</td>
+      <td>{{Precise, testable rule (inputs, computation, outputs, errors).}}</td>
+      <td>REQ-{{FEATURE}}-001</td>
+      <td>Active | Deprecated</td>
+      <td>{{TRIGRAM}}-{{NNN}}</td>
+    </tr>
+  </table>
+
+  <h2>3. Data model</h2>
+  <table>
+    <tr><th>DTO (commons / front model)</th><th>Field</th><th>Type</th><th>Constraints</th></tr>
+    <tr><td>{{EntityDto}}</td><td>{{field}}</td><td>{{type}}</td><td>{{constraints}}</td></tr>
+  </table>
+  <p>JSON file: <code>&lt;base-path&gt;/real-estate-investment-tools/{{collection}}.json</code></p>
+
+  <h2>4. API</h2>
+  <table>
+    <tr><th>Verb</th><th>URL</th><th>Request</th><th>Response</th><th>Errors (message keys)</th><th>Rules</th></tr>
+    <tr><td>GET</td><td>/api/v1/{{entities}}</td><td>–</td><td>{{EntityDto}}[]</td><td>error.{{...}}</td><td>RG-{{FUNCTION}}-001</td></tr>
+  </table>
+
+  <h2>5. Front-end</h2>
+  <p>Pages/components, Material components used, i18n keys (<code>{{feature}}.*</code>).</p>
+
+  <h2>6. Change history</h2>
+  <table>
+    <tr><th>Date</th><th>Ticket</th><th>Change</th></tr>
+    <tr><td>{{YYYY-MM-DD}}</td><td>{{TRIGRAM}}-{{NNN}}</td><td>Initial version</td></tr>
+  </table>
+</body>
+</html>
